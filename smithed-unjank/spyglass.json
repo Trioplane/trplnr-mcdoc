@@ -21,6 +21,17 @@
                 "ext": ".json",
                 "pack": "data"
             }
-        }
+        },
+        "mcmetaSummaryOverrides": {
+            "commands": {
+                "path": "./mcdoc/smithed-unjank/commands.json",
+                "replace": false
+            },
+            "registries": {
+                "path": "./mcdoc/smithed-unjank/registries.json",
+                "replace": false
+            }
+        },
+        "enableSymbolCache": false
     }
 }

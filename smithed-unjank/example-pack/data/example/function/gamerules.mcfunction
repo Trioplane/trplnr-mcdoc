@@ -1,0 +1,1 @@
+gamerule unjank:send_trigger_feedback
