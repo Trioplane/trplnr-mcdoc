@@ -9,3 +9,6 @@ project-name/
 ├── example-pack/ # An example pack showcasing the documentation
 └── spyglass.json # Optional config file that contains extra settings for the documentation to work
 ```
+
+List of documented projects:
+- [Unjank by Smithed](https://github.com/Smithed-MC/unjank) *([goto](/smithed-unjank/))*
