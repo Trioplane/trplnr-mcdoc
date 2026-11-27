@@ -1,0 +1,16 @@
+{
+  "type": "unjank:item",
+  "item": {
+    "id": "minecraft:cracked_polished_blackstone_bricks"
+  },
+  "after": {
+    "items": "#acacia_logs",
+    "components": {
+      "axolotl/variant": "lucy"
+    },
+    "predicates": {
+      "villager/variant": "jungle"
+    }
+  },
+  "operator": true
+}

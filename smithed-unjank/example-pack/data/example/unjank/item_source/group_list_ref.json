@@ -1,0 +1,34 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:cracked_polished_blackstone_bricks"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "archaeology/desert_pyramid"
+    },
+    {
+      "type": "unjank:group",
+      "items": "example:item"
+    },
+    {
+      "type": "unjank:group",
+      "items": "#example:all"
+    },
+    {
+      "type": "unjank:group",
+      "items": [
+        {
+          "type": "unjank:item",
+          "item": {
+            "id": "minecraft:debug_stick"
+          }
+        }
+      ]
+    }
+  ]
+}

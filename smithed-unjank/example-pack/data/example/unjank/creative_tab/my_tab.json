@@ -1,0 +1,17 @@
+{
+  "title": [{"player": "Trplnr"}, " trp's thingies"],
+  "icon": {
+    "id": "player_head",
+    "components": {
+      "profile": "Trplnr"
+    }
+  },
+  "items": [
+    "example:item",
+    "example:loot",
+    "example:group_single_ref",
+    "example:group_tag_ref",
+    "example:group_list_ref",
+    "example:extra_fields"
+  ]
+}

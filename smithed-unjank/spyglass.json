@@ -1,0 +1,26 @@
+{
+    "env": {
+        "customResources": {
+            "unjank/item_source": {
+                "category": "unjank:item_source",
+                "ext": ".json",
+                "pack": "data"
+            },
+            "unjank/creative_tab": {
+                "category": "unjank:creative_tab",
+                "ext": ".json",
+                "pack": "data"
+            },
+            "tags/unjank/item_source": {
+                "category": "tag/unjank:item_source",
+                "ext": ".json",
+                "pack": "data"
+            },
+            "tags/unjank/creative_tab": {
+                "category": "tag/unjank:creative_tab",
+                "ext": ".json",
+                "pack": "data"
+            }
+        }
+    }
+}
