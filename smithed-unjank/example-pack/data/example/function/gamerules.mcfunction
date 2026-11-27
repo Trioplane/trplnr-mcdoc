@@ -1,1 +1,9 @@
-gamerule unjank:send_trigger_feedback
+gamerule unjank:send_trigger_feedback disabled
+gamerule unjank:send_trigger_feedback sourceAndOps
+gamerule unjank:send_trigger_feedback sourceOnly
+
+gamerule unjank:broadcast_macro_failure false
+gamerule unjank:broadcast_macro_failure true
+
+gamerule unjank:log_macro_failure false
+gamerule unjank:log_macro_failure true
